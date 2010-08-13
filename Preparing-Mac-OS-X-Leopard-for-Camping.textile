@@ -12,6 +12,8 @@ The default gems that come with Leopard are at:
 Your updated and new gems are installed by default at:
 @/Library/Ruby/Gems/1.8@
 
+Finally, if you've ever done @gem install@ as a non-admin user (i.e. not using @sudo@) you'll probably have a @.gem@ folder in your Home folder, which you can probably remove (unless you've deliberately added it to your path).
+
 You can update RubyGems with @sudo gem update --system@ and although some warn of "fixes required for applications like Aptana and NetBeans":http://discussions.apple.com/thread.jspa?threadID=1202925&tstart=0, Apple's own "Rails developer page":http://developer.apple.com/tools/developonrailsleopard.html seems to think it's okay, and others suggest these "issues may have been fixed by 10.5.7":http://www.rojotek.com/blog/2009/05/27/updating-rubygems-in-os-x/.
 
 Do @gem list --local@ to see the full list from both locations. If you just want to see what you've installed, type
