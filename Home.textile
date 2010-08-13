@@ -2,20 +2,28 @@
 
 Camping is a small web framework, less than 4k, a little white blood cell in the vein of Rails. "See it for yourself.":http://github.com/camping/camping/blob/master/lib/camping.rb
 
-h2. Some handy links for version 1.9:
+??We're still sorting things out, so you'll have to <code>gem install camping --source http://gems.judofyr.net/</code> to get the latest version.??
 
-* "Camping, the Reference":http://stuff.judofyr.net/camping-docs/api.html
-* "Camping, a Microframework":http://stuff.judofyr.net/camping-docs/ (updated version)
-* "Camping, the Book":http://stuff.judofyr.net/camping-docs/book.html (in progress, but enough to get started)
-* "Camping mailing list details":http://www.mail-archive.com/camping-list@rubyforge.org/info.html (easy-search mail-list archive)
-* "Issues":http://github.com/camping/camping/issues
-* "Upgrading from Camping 1.5":http://stuff.judofyr.net/camping-docs/book/51_upgrading.html
+h2. Starting Out Your Camping
 
-If you need it, here's a "Pastie of the tutorial file":http://pastie.org/679778 from ??Camping, the Book??.
+* [[Installation]]: Getting your Camping affairs.
+* [[Short example]]: See a complete Camping app with notes
+* "The Camping Book":http://stuff.judofyr.net/camping-docs/book.html: Definitely the best way to get started
+* [[Rules of Thumb]]: Some of the rules of thumb of Camping
+* "Upgrading from Camping 1.5":http://stuff.judofyr.net/camping-docs/book/51_upgrading.html: Upgrade your older app to the latest version
 
-Note: in ??Camping, a Microframework?? above, the basic install needs to be (as root/sudo):
+h2. The World of Camping
 
-@gem install rack@
-@gem install camping --source http://gems.judofyr.net@
+* "The Camping mailing list":http://rubyforge.org/mailman/listinfo/camping-list: Questions, comments? This is where you should ask
+* "#camping @ irc.freenode.net":http://java.freenode.net/?channel=camping: 
+* "The Camping Reference":http://stuff.judofyr.net/camping-docs/api.html: Complete documentation for Camping
+* "Bugs/issues":http://github.com/camping/camping/issues: See if others have the same issues, or report it yourself
 
-This will give you version 1.9.354 (or later - check with @gem list --local@).
+h2. Other Useful Pages
+
+* "The searchable mailing list archive":http://www.mail-archive.com/camping-list@rubyforge.org/info.html
+* "Pastie of the tutorial file":http://pastie.org/679778 from ??Camping, the Book??
+
+h2. &nbsp;
+
+p=. !http://github.com/camping/camping/raw/master/extras/images/i-wish.png!
