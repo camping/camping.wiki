@@ -34,4 +34,4 @@ These will all go into @/Library/Ruby/Gems/1.8@
 
 When updating sqlite3-ruby you may see lots of lines starting "No definition for " it indicates missing documentation, but the gem will still work.
 
-You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard. To stop the Camping test server Mongrel, press *ctrl C* (because no-one tells you this).
+You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard. To stop the Camping test server without closing the Terminal window, Mongrel, press *ctrl C* (because no-one tells you this).
