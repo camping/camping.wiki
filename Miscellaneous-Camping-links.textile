@@ -7,7 +7,7 @@ If you find a useful and recent Camping 1.9/2.0 link, add it here:
 * "Using Captchator in Camping":http://errtheblog.com/posts/43-captchator-on-rails (from Err the blog, creator of Cheat)
 * "The current docs on rdoc.info":http://rdoc.info/projects/camping/camping
 * "Markaby docs on RubyForge":http://markaby.rubyforge.org/ (to v0.3)
-* "Markaby on Github":http://github.com/markaby/markaby/ (v0.6.5)
+* "Markaby on Github":http://github.com/markaby/markaby/ (v0.6.5) also see "_why's Markaby":http://joho.github.com/markaby/
 
 h2. Sites built with Camping
 
