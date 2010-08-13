@@ -14,7 +14,11 @@ Your updated and new gems are installed by default at:
 
 You can update RubyGems with @sudo gem update --system@ and although some warn of "fixes required for applications like Aptana and NetBeans":http://discussions.apple.com/thread.jspa?threadID=1202925&tstart=0, Apple's own "Rails developer page":http://developer.apple.com/tools/developonrailsleopard.html seems to think it's okay, and others suggest these "issues may have been fixed by 10.5.7":http://www.rojotek.com/blog/2009/05/27/updating-rubygems-in-os-x/.
 
-Do @gem list --local@ to see the full list from both locations. If you just want to see what you've installed, type @cd /Library/Ruby/Gems/1.8@, then (e.g.) @ls -al@ to see what's there after each new gem install. For documentation on the gems you've installed (including Camping), type @gem server@ and visit @http://localhost:8808/@ (after updates, close the terminal window to stop gem server, then launch it again in a new window).
+Do @gem list --local@ to see the full list from both locations. If you just want to see what you've installed, type
+@cd /Library/Ruby/Gems/1.8@
+then (e.g.)
+@ls -al@
+to see what's there after each new gem install. For documentation on the gems you've installed (including Camping), type @gem server@ and visit @http://localhost:8808/@ (after updates, close the terminal window to stop gem server, then launch it again in a new window).
 
 h2. Install Camping and what it needs
 
@@ -30,4 +34,4 @@ These will all go into @/Library/Ruby/Gems/1.8@
 
 When updating sqlite3-ruby you may see lots of lines starting "No definition for " it indicates missing documentation, but the gem will still work.
 
-You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard.
+You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard. To stop the Camping test server Mongrel, press *ctrl C* (because no-one tells you this).
