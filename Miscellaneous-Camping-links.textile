@@ -19,3 +19,4 @@ From "Philippe Monnet":http://blog.monnet-usa.com/ :
 h2. Sites built with Camping
 
 * "Cheat: command line cheat sheets":http://cheat.errtheblog.com/
+* "My Skills Map":http://www.myskillsmap.com/
