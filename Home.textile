@@ -1,6 +1,10 @@
-Welcome to the Camping wiki!
+h1. Camping, a Microframework
 
-Some handy links for version 1.9:
+!>http://github.com/camping/camping/raw/master/extras/images/square-badge.png!
+
+Camping is a small web framework, less than 4k, a little white blood cell in the vein of Rails. "See it for yourself.":http://github.com/camping/camping/blob/master/lib/camping.rb
+
+h2. Some handy links for version 1.9:
 
 * "Camping, the Reference":http://stuff.judofyr.net/camping-docs/api.html
 * "Camping, a Microframework":http://stuff.judofyr.net/camping-docs/ (updated version)
