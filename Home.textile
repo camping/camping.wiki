@@ -1,5 +1,3 @@
-h1. Camping, a Microframework
-
 !>http://github.com/camping/camping/raw/master/extras/images/square-badge.png!
 
 Camping is a small web framework, less than 4k, a little white blood cell in the vein of Rails. "See it for yourself.":http://github.com/camping/camping/blob/master/lib/camping.rb
