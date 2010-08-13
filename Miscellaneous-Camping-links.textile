@@ -1,0 +1,3 @@
+If you find a useful and recent Camping 1.9 link, add it here:
+
+"How to go Camping on AppEngine with JRuby":http://gist.github.com/170381
