@@ -17,6 +17,7 @@ From "Philippe Monnet":http://blog.monnet-usa.com/ :
 * "NewRelic Support for Camping":http://blog.monnet-usa.com/?p=223 Visualize Application Metrics for your Ruby Camping Application on NewRelic
 * "Camping light (nosql) with MongoDB":http://blog.monnet-usa.com/?p=288 Doing the NoSQL thing with camping.
 * "Transform Your Ruby Camping Web App Into An OAuth Provider":http://bit.ly/caoapost
+* "Implementing Ruby Camping REST Services With RESTstop":http://blog.monnet-usa.com/?p=298
 
 h2. Sites built with Camping
 
