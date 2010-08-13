@@ -1,6 +1,6 @@
 Welcome to the camping wiki!
 
-Some handy links:
+Some handy links for version 1.9.336:
 
 * "Camping, the Reference":http://stuff.judofyr.net/camping-docs/api.html
 * "Camping, a Microframework":http://stuff.judofyr.net/camping-docs/ (updated version)
