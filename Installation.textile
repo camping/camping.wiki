@@ -1,0 +1,29 @@
+Before you can install Camping, you'll need both Ruby and RubyGems, so if you don’t have that installed yet, go grab it! Once that’s sorted out, open up a Terminal or Command Line and enter (if you're on Linux/OS X you might run it as root):
+
+<pre><code>gem install camping</code></pre>
+
+Even better, install the [[Camping Omnibus]], a full package of recommended libs:
+
+<pre><code>gem install camping-omnibus</code></pre>
+
+If not, you should be aware of that Camping itself only depends on Rack, and if your going to use the views you also need to install @markaby@, and if you’re going to use the database you'll need @activerecord@ as well.
+
+<pre><code>gem install markaby
+gem install activerecord</code></pre>
+
+h2. Experimental version
+
+If you want to live on the edge, Magnus Holm provides semi-stable gems:
+
+<pre><code>gem install camping --source http://gems.judofyr.net/</code></pre>
+
+You can also clone the repo and use the @rake gem@ command:
+
+<pre><code>git clone git://github.com/camping/camping.git
+rake gem
+cd pkg
+gem install --local camping-VERSION.gem</code></pre>
+
+h2. Other guides
+
+* [[Preparing Mac OS X Leopard for Camping]]
