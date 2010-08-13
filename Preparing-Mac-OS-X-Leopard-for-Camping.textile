@@ -18,12 +18,13 @@ Do @gem list --local@ to see the full list from both locations. If you just want
 
 h2. Install Camping and what it needs
 
-@gem dependency camping@ shows that Camping requires only Rack >= 0.3 and markaby >= 0.5, so install Rack, Markaby and Camping and update Mongrel (and - if you're going to use it - update the Leopard version of ActiveRecord and sqlite3-ruby):
+@gem dependency camping@ shows that Camping requires only Rack >= 0.3 and (for generating HTML) markaby >= 0.5, so install Rack, Markaby and Camping and update Mongrel (and - if you're going to use it - update the Leopard version of ActiveRecord and sqlite3-ruby):
 @sudo gem install rack@
 @sudo gem install markaby@
 @sudo gem install camping --source http://gems.judofyr.net/@
-@sudo gem update activerecord@
 @sudo gem update mongrel@
+@sudo gem update activerecord@
+@sudo gem update sqlite3-ruby@
 
 These will all go into @/Library/Ruby/Gems/1.8@
 
