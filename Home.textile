@@ -9,7 +9,7 @@ h2. Starting Out Your Camping
 * "The Camping Book":http://camping.rubyforge.org/book.html: Definitely the best way to get started
 * [[Rules of Thumb]]: Some of the rules of thumb of Camping
 * "Upgrading from Camping 1.5":http://camping.rubyforge.org/book/51_upgrading.html: Upgrade your older app to the latest version
-* "Camping unabridged":http://github.com/camping/camping/blob/master/lib/camping-unabridged.rb is a friendly, readable version of the source code, nicely seasoned with useful comments
+* "Camping unabridged":http://github.com/camping/camping/blob/master/lib/camping-unabridged.rb: a friendly version of the source code, nicely seasoned with useful comments
 
 h2. The World of Camping
 
