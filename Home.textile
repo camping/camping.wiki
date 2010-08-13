@@ -2,21 +2,19 @@
 
 Camping is a small web framework, less than 4k, a little white blood cell in the vein of Rails. "See it for yourself.":http://github.com/camping/camping/blob/master/lib/camping.rb
 
-??We're still sorting things out, so you'll have to <code>gem install camping --source http://gems.judofyr.net/</code> to get the latest version.??
-
 h2. Starting Out Your Camping
 
 * [[Installation]]: Getting your Camping affairs.
 * [[Short example]]: See a complete Camping app with notes
-* "The Camping Book":http://stuff.judofyr.net/camping-docs/book.html: Definitely the best way to get started
+* "The Camping Book":http://camping.rubyforge.org/book.html: Definitely the best way to get started
 * [[Rules of Thumb]]: Some of the rules of thumb of Camping
-* "Upgrading from Camping 1.5":http://stuff.judofyr.net/camping-docs/book/51_upgrading.html: Upgrade your older app to the latest version
+* "Upgrading from Camping 1.5":http://camping.rubyforge.org/book/51_upgrading.html: Upgrade your older app to the latest version
 
 h2. The World of Camping
 
 * "The Camping mailing list":http://rubyforge.org/mailman/listinfo/camping-list: Questions, comments? This is where you should ask
 * "#camping @ irc.freenode.net":http://java.freenode.net/?channel=camping: 
-* "The Camping Reference":http://stuff.judofyr.net/camping-docs/api.html: Complete documentation for Camping
+* "The Camping Reference":http://camping.rubyforge.org/api.html: Complete documentation for Camping
 * "Bugs/issues":http://github.com/camping/camping/issues: See if others have the same issues, or report it yourself
 
 h2. Other Useful Pages
