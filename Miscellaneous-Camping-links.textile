@@ -9,6 +9,13 @@ If you find a useful and recent Camping 1.9/2.0 link, add it here:
 * "Markaby docs on RubyForge":http://markaby.rubyforge.org/ (to v0.3)
 * "Markaby on Github":http://github.com/markaby/markaby/ (v0.6.5) also see "_why's Markaby":http://joho.github.com/markaby/
 
+h2. Camping 'plug-ins' and 'add-ons'
+
+From "Philippe Monnet":http://blog.monnet-usa.com/ :
+
+* "Google sitemap generator":http://gist.github.com/330973
+* "NewRelic Support for Camping":http://blog.monnet-usa.com/?p=223
+
 h2. Sites built with Camping
 
 * "Cheat: command line cheat sheets":http://cheat.errtheblog.com/
