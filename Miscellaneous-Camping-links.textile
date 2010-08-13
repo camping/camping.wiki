@@ -2,3 +2,4 @@ If you find a useful and recent Camping 1.9/2.0 link, add it here:
 
 * "How to go Camping on AppEngine with JRuby":http://gist.github.com/170381
 * "How to run Camping 2.0 apps on Heroku":http://radiant-sunset-95.heroku.com/how-to-run-camping-2-apps-on-heroku
+* "polzr.goes :Camping - a little blog on Camping":http://polzr.blogspot.com/
