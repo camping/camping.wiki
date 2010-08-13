@@ -1,0 +1,32 @@
+These notes are for setting up a fresh OS X Leopard system (10.5.8) to run Camping, in as few steps as possible. It presumes you know how to use Apple's Terminal. If you want more, there's an "extensive article on setting up OS X for Ruby development":http://www.elsn.org/articles/mac-setup/ elsewhere; or "see this article to set up Ruby on Windows or Linux":http://www.elsn.org/articles/installing-ruby/.
+
+If you don't have it already, install the latest Developer Tools that will run on 10.5.8 (XCode 3.1.4). You can get "XCode 3.1.4 from Softpedia":http://mac.softpedia.com/get/Development/Compilers/Apple-Xcode.shtml or from Apple's "Developer Connection":http://developer.apple.com (free to join).
+
+h2. Gem locations in Leopard
+
+There are various sources of information about Leopard's gem installs - this is a summary of the main points.
+
+The default gems that come with Leopard are at:
+@/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/gems/1.8@
+
+Your updated and new gems are installed by default at:
+@/Library/Ruby/Gems/1.8@
+
+You can update RubyGems with @sudo gem update --system@ and although some warn of "fixes required for applications like Aptana and NetBeans":http://discussions.apple.com/thread.jspa?threadID=1202925&tstart=0, Apple's own "Rails developer page":http://developer.apple.com/tools/developonrailsleopard.html seems to think it's okay, and others suggest these "issues may have been fixed by 10.5.7":http://www.rojotek.com/blog/2009/05/27/updating-rubygems-in-os-x/.
+
+Do @gem list --local@ to see the full list from both locations. If you just want to see what you've installed, type @cd /Library/Ruby/Gems/1.8@, then (e.g.) @ls -al@ to see what's there after each new gem install. For documentation on the gems you've installed (including Camping), type @gem server@ and visit @http://localhost:8808/@ (after updates, close the terminal window to stop gem server, then launch it again in a new window).
+
+h2. Install Camping and what it needs
+
+@gem dependency camping@ shows that Camping requires only Rack >= 0.3 and markaby >= 0.5, so install Rack, Markaby and Camping and update Mongrel (and - if you're going to use it - update the Leopard version of ActiveRecord and sqlite3-ruby):
+@sudo gem install rack@
+@sudo gem install markaby@
+@sudo gem install camping --source http://gems.judofyr.net/@
+@sudo gem update activerecord@
+@sudo gem update mongrel@
+
+These will all go into @/Library/Ruby/Gems/1.8@
+
+When updating sqlite3-ruby you may see lots of lines starting "No definition for " it indicates missing documentation, but the gem will still work.
+
+You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard.
