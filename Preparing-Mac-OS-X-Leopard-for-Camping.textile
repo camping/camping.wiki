@@ -18,7 +18,7 @@ Do @gem list --local@ to see the full list from both locations. If you just want
 @cd /Library/Ruby/Gems/1.8@
 then (e.g.)
 @ls -al@
-to see what's there after each new gem install. For documentation on the gems you've installed (including Camping), type @gem server@ and visit @http://localhost:8808/@ (after updates, hit *ctrl Z* to stop gem server or close the terminal window, then launch it again).
+to check the new files after each new gem install. For documentation on the gems you've installed (including Camping), type @gem server@ and visit @http://localhost:8808/@ (after updates, hit *ctrl Z* to stop gem server or close the terminal window, then launch it again).
 
 h2. Install Camping and what it needs
 
