@@ -1,1 +1,9 @@
 Welcome to the camping wiki!
+
+Some handy links:
+
+* "Camping, the Reference":http://stuff.judofyr.net/camping-docs/api.html
+* "Camping, a Microframework":http://stuff.judofyr.net/camping-docs/ (updated version)
+* "Camping, the Book":http://stuff.judofyr.net/camping-docs/book.html (in progress, but more than enough to get started)
+* "Camping mailing list details":http://www.mail-archive.com/camping-list@rubyforge.org/info.html (easy-search mail-list archive)
+* "Bugs":http://github.com/camping/camping/issues
