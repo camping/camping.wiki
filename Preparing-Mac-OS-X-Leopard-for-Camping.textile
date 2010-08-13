@@ -22,16 +22,19 @@ to see what's there after each new gem install. For documentation on the gems yo
 
 h2. Install Camping and what it needs
 
-@gem dependency camping@ shows that Camping requires only Rack >= 0.3 and (for generating HTML) markaby >= 0.5, so install Rack, Markaby and Camping and update Mongrel (to use a database in Camping, you could also update the Leopard versions of ActiveRecord and sqlite3-ruby):
+@gem dependency camping@ shows that Camping requires only Rack >= 0.3 and (for generating HTML) markaby >= 0.5, so install Rack, Markaby and Camping:
 @sudo gem install rack@
 @sudo gem install markaby@
 @sudo gem install camping --source http://gems.judofyr.net/@
+
+You might also want to update the Leopard versions of Mongrel and Rake and, for using databases, ActiveRecord and sqlite3-ruby:
 @sudo gem update mongrel@
+@sudo gem update rake@
 @sudo gem update activerecord@
 @sudo gem update sqlite3-ruby@
 
-These will all go into @/Library/Ruby/Gems/1.8@
+These (including the updates) will be installed in @/Library/Ruby/Gems/1.8@
 
-When updating sqlite3-ruby you may see lots of lines starting "No definition for " it indicates missing documentation, but the gem will still work.
+When updating sqlite3-ruby you may see lots of lines starting "No definition for " which indicates missing documentation, but the gem will still work.
 
 You can now "go Camping":http://stuff.judofyr.net/camping-docs/book/02_getting_started.html in Leopard. To stop the Camping test server without closing the Terminal window, Mongrel, press *ctrl C* (because no-one tells you this).
