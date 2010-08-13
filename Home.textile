@@ -1,9 +1,16 @@
-Welcome to the camping wiki!
+Welcome to the Camping wiki!
 
-Some handy links for version 1.9.336:
+Some handy links for version 1.9:
 
 * "Camping, the Reference":http://stuff.judofyr.net/camping-docs/api.html
 * "Camping, a Microframework":http://stuff.judofyr.net/camping-docs/ (updated version)
 * "Camping, the Book":http://stuff.judofyr.net/camping-docs/book.html (in progress, but more than enough to get started)
 * "Camping mailing list details":http://www.mail-archive.com/camping-list@rubyforge.org/info.html (easy-search mail-list archive)
 * "Bugs":http://github.com/camping/camping/issues
+
+Note: in ??Camping, a Microframework?? above, the basic install needs to be (as root/sudo):
+
+@gem install rack@
+@gem install camping --source http://gems.judofyr.net@
+
+This will give version 1.9.316.
