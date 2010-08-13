@@ -1,6 +1,6 @@
 These notes are for setting up a fresh OS X Leopard system (10.5.8) to run Camping, in as few steps as possible. It presumes you know how to use Apple's Terminal, but may not have arrived here via "Rails":http://rubyonrails.org/. If you want more, there's an "extensive article on setting up OS X for Ruby development":http://www.elsn.org/articles/mac-setup/ elsewhere, and you can also read the "Ruby gems install guide":http://docs.rubygems.org/read/chapter/3. If you aren't using OS X "see this article to set up Ruby on Windows or Linux":http://www.elsn.org/articles/installing-ruby/. If you know better, please edit this page!
 
-If you don't have it already, install the latest Developer Tools that will run on 10.5.8 (XCode 3.1.4). You can get "XCode 3.1.4 from Softpedia":http://mac.softpedia.com/get/Development/Compilers/Apple-Xcode.shtml or from Apple's "Developer Connection":http://developer.apple.com (free to join). You can then try the Camping tutorial in the free XCode environment and editor.
+If you don't have it already, install the latest Developer Tools that will run on 10.5.8 (XCode 3.1.4). You can get "XCode 3.1.4 from Softpedia":http://mac.softpedia.com/get/Development/Compilers/Apple-Xcode.shtml or from Apple's "Developer Connection":http://developer.apple.com (free to join). You can then try the "Camping tutorial":http://camping.rubyforge.org/book/02_getting_started.html in the free XCode environment and editor.
 
 h2. Gem locations in Leopard
 
