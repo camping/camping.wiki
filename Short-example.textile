@@ -8,7 +8,7 @@ Camping.goes :HomePage
 module HomePage::Controllers
 
   # The index page shows the `index' view.
-  class Index
+  class Index < R '/'
     def get
       render :index 
     end
