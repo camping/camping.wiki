@@ -9,6 +9,7 @@ h2. Some handy links for version 1.9:
 * "Camping, the Book":http://stuff.judofyr.net/camping-docs/book.html (in progress, but enough to get started)
 * "Camping mailing list details":http://www.mail-archive.com/camping-list@rubyforge.org/info.html (easy-search mail-list archive)
 * "Bugs":http://github.com/camping/camping/issues
+* "Upgrading from Camping 1.5":http://stuff.judofyr.net/camping-docs/book/51_upgrading.html
 
 If you need it, here's a "Pastie of the tutorial file":http://pastie.org/679778 from ??Camping, the Book??.
 
