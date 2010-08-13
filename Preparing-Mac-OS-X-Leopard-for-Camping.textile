@@ -25,7 +25,7 @@ h2. Install Camping and what it needs
 @gem dependency camping@ shows that Camping requires only Rack >= 0.3 and (for generating HTML) markaby >= 0.5, so install Rack, Markaby and Camping:
 @sudo gem install rack@
 @sudo gem install markaby@
-@sudo gem install camping --source http://gems.judofyr.net/@
+@sudo gem install camping@
 
 You might also want to update the Leopard versions of Mongrel and Rake and, for using databases, ActiveRecord and sqlite3-ruby:
 @sudo gem update mongrel@
