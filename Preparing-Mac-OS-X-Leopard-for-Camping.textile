@@ -1,10 +1,10 @@
-These notes are for setting up a fresh OS X Leopard system (10.5.8) to run Camping, in as few steps as possible. It presumes you know how to use Apple's Terminal. If you want more, there's an "extensive article on setting up OS X for Ruby development":http://www.elsn.org/articles/mac-setup/ elsewhere. If you aren't using OS X "see this article to set up Ruby on Windows or Linux":http://www.elsn.org/articles/installing-ruby/.
+These notes are for setting up a fresh OS X Leopard system (10.5.8) to run Camping, in as few steps as possible. It presumes you know how to use Apple's Terminal. If you want more, there's an "extensive article on setting up OS X for Ruby development":http://www.elsn.org/articles/mac-setup/ elsewhere. If you aren't using OS X "see this article to set up Ruby on Windows or Linux":http://www.elsn.org/articles/installing-ruby/. If you know better, please edit this page!
 
 If you don't have it already, install the latest Developer Tools that will run on 10.5.8 (XCode 3.1.4). You can get "XCode 3.1.4 from Softpedia":http://mac.softpedia.com/get/Development/Compilers/Apple-Xcode.shtml or from Apple's "Developer Connection":http://developer.apple.com (free to join).
 
 h2. Gem locations in Leopard
 
-There are various sources of information about Leopard's gem installs - this is a summary of the main points.
+Camping and the gems it uses can easily be installed with the default Leopard system. There are various sources of information (and warnings) about this but never fear, here is a summary of the main points.
 
 The default gems that come with Leopard are at:
 @/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/gems/1.8@
