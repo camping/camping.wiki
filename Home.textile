@@ -12,7 +12,6 @@ h2. Starting Out Your Camping
 
 h2. The World of Camping
 
-* "Camping 2.0 announcement":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/360767 on RubyTalk
 * "The Camping mailing list":http://rubyforge.org/mailman/listinfo/camping-list: Questions, comments? This is where you should ask
 * "#camping @ irc.freenode.net":http://java.freenode.net/?channel=camping: 
 * "The Camping Reference":http://camping.rubyforge.org/api.html: Complete documentation for Camping
@@ -20,6 +19,7 @@ h2. The World of Camping
 
 h2. Other Useful Pages
 
+* "Camping 2.0 announcement":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/360767 on RubyTalk
 * "The searchable mailing list archive":http://www.mail-archive.com/camping-list@rubyforge.org/info.html
 * "Pastie of the tutorial file":http://pastie.org/679778 from ??Camping, the Book??
 
