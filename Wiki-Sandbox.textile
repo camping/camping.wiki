@@ -1,0 +1,1 @@
+I'm making a little camping wiki mirror, and thinking we could move the site in to the wiki laters. This is my little article for poking at github to verify cache stuff works right. Ignore me!
