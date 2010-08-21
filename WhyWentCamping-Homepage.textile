@@ -1,18 +1,18 @@
-<img src="/img/badge.gif" width="80" style="float: left; margin-right: 1ex;">
+<img src="http://camping.rubyforge.org/img/badge.gif" width="80" style="float: left; margin-right: 1ex;">
 
 Camping is a web framework which consistently stays at less than 4kB of code. You can probably view the complete source code on a single page. But, you know, it’s so small that, if you think about it, what can it really do?
 
-The idea here is to store a complete fledgling web application in a single file like many small CGIs. But to organize it as a Model-View-Controller application like Rails does. You can then easily move it to Rails once you’ve got it going.
+The idea here is to store a complete fledgling web application in a single file like many small CGIs. But to organize it as a "Model-View-Controller":http://en.wikipedia.org/wiki/Model–View–Controller#Overview application like "Rails":http://rubyonrails.org/ does.
 
-h2. Short Example
+h2. Little Blog
 
-bc.. ruby do 
-  Camping.goes :Blog 
- 
-  module Blog::Models 
-    class Post < Base; end 
-  end 
- 
+ruby do
+  Camping.goes :Blog
+
+  module Blog::Models
+    class Post < Base; end
+  end
+
   module Blog::Controllers
     class Index
       def get
@@ -32,22 +32,20 @@ bc.. ruby do
   end
 end
 
-h2(#getting-started). Getting Started
 
-Interested yet? Great, the links below should get you started pretty quickly. If you're having some problems or there's something you're wondering about, don't hesitate to join the "community":#community.
+h2(#getting-started). Okay, but help me!
 
-"*Installation:*":installation By using RubyGems it's just a matter of a few keystrokes to install Camping. There's also experimental builds if you want the
-latest features.
+Alright! There are as many as a dozen people idling on [[IRC]] right now! We also have a pretty funky "Mailing List":http://rubyforge.org/mailman/listinfo/camping-list full of helpful critters. 
 
-"*The Camping Book:*":book Something about the book.
+*[[Installation]]*: If you have "RubyGems":http://rubygems.org/, 'gem install camping'. This guide will help if you'd like to use even newer versions, or have any trouble installing.
 
-"*Rules of Thumb:*":rules-of-thumb Something about the rules of thumb.
+*[[The Camping Book]]*: A nifty little pocket full of tricks.
 
-"*Philosophy:*":philosophy Something about what makes Camping different.
+*[[Rules of Thumb]]*: All about thumbs.
 
-"*The Camping Wiki*":wiki Something about the wiki.
+*[[Philosophy]]*: A peek inside the brains of some of the most renowned campers. Quickly: Camping is all about having fun and exploring, and while it is blazingly fast and certainly useful for Serious Business™, our goals are not to take over the worlds of commerce and business.
 
-"*Upgrading:*":upgrading Something about upgrading from Camping 1.5.
+*[[Upgrading]]*: All about upgrading from Camping 1.5.
 
 
 h2(#community). Community
@@ -63,13 +61,6 @@ If you have any feature requests or suggestions on how we can improve Camping, d
 "*Issues:*":issues We also have a bug tracker where you can see all of the known (and resolved) bugs and feature requests at the moment. If you have a very specific problem, it might be a good idea to see if it's been reported before. If not, you might open a new issue or maybe ask the the mailing list.
 
 "*Source code:*":source The source code of Camping is available freely under the MIT licence, which pretty much give you permission to do anything you want with it.
-
-[installation]http://wiki.github.com/camping/camping/installation
-[book]http://camping.rubyforge.org/book.html
-[[Rules of Thumb]]
-[wiki]http://wiki.github.com/camping/camping/
-[[Philosophy]]
-[upgrading]http://camping.rubyforge.org/book/51_upgrading.html
 
 [mailing-list]http://rubyforge.org/mailman/listinfo/camping-list
 [search-mailing-list]http://www.mail-archive.com/camping-list@rubyforge.org/info.html
