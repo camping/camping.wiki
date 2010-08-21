@@ -1,1 +1,18 @@
 I'm making a little camping wiki mirror, and thinking we could move the site in to the wiki laters. This is my little article for poking at github to verify cache stuff works right. Ignore me!
+
+h2. This is a fancy h2 heading
+
+And also…
+
+h3. This is a h3, with a code sample!
+
+ruby do
+  Camping.goes :ForAWalk
+  # and then
+  class OfSchoolKids
+    include Geoffrey
+    def a_new_fashion
+      # like the trail blazers they are
+    end
+  end
+end
