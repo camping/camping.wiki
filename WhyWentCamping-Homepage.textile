@@ -6,8 +6,7 @@ The idea here is to store a complete fledgling web application in a single file 
 
 h2. Short Example
 
-bc.. 
-ruby do 
+bc.. ruby do 
   Camping.goes :Blog 
  
   module Blog::Models 
