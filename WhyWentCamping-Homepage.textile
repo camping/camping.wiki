@@ -6,13 +6,14 @@ The idea here is to store a complete fledgling web application in a single file 
 
 h2. Short Example
 
-ruby do
-  Camping.goes :Blog
-
-  module Blog::Models
-    class Post < Base; end
-  end
-
+bc.. 
+ruby do 
+  Camping.goes :Blog 
+ 
+  module Blog::Models 
+    class Post < Base; end 
+  end 
+ 
   module Blog::Controllers
     class Index
       def get
@@ -31,7 +32,6 @@ ruby do
     end
   end
 end
-
 
 h2(#getting-started). Getting Started
 
