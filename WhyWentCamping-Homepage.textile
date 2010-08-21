@@ -4,7 +4,6 @@ Camping is a web framework which consistently stays at less than 4kB of code. Yo
 
 The idea here is to store a complete fledgling web application in a single file like many small CGIs. But to organize it as a "Model-View-Controller":http://en.wikipedia.org/wiki/Model–View–Controller#Overview application like "Rails":http://rubyonrails.org/ does.
 
-bc.
 h2. Little Blog
 
 ruby do
