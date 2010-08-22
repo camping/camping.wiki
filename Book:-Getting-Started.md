@@ -6,19 +6,19 @@ end
 
 Save it. Then, open a command prompt in the same directory. You’ll want to run:
 
-  camping nuts.rb
+    camping nuts.rb
 
 And you should get a message which reads:
 
-  ** Camping running on 0.0.0.0:3301.
+    ** Camping running on 0.0.0.0:3301.
 
 This means that right now The Camping Server is running on port 3301 on your machine. Open your browser and visit http://localhost:3301/.
 
 Your browser window should show:
 
-  Camping Problem!
-  
-  / Not found
+    Camping Problem!
+    
+    / Not found
 
 No problem with that. The Camping Server is running, but it doesn’t know what to show. Let’s tell him.
 
@@ -42,7 +42,7 @@ end
 
 Save the file and refresh the browser window. Your browser window should show the time, e.g.
 
-  Sun Jul 15 12:56:15 +0200 2007
+    Sun Jul 15 12:56:15 +0200 2007
 
 
 Enjoying the view
@@ -78,7 +78,7 @@ end
 
 Save the file and refresh your browser window and it should show a message like:
 
-   The current time is: Sun Jul 15 13:05:41 +0200 2007
+    The current time is: Sun Jul 15 13:05:41 +0200 2007
 
 And the window title reads "Nuts And GORP".
 
@@ -162,7 +162,9 @@ ruby do
     end
   end
 end
+
 Drop the `< R`-part and it attemps to read your mind. It won’t always succeed, but it can simplify your application once in a while.
+
 
 Modeling the world
 ---------------------------
@@ -212,16 +214,16 @@ end
 
 Now we have our first version of our model. It says:
 
-  If you want to migrate up to version one,
-    create the skeleton for the Page model,
-    which should be able to store,
-      "title" which is a string,
-      "content" which is a larger text,
-      "created_at" which is the time it was created,
-      "updated_at" which is the previous time it was updated.
-
-  If you want to migrate down from version one,
-    remove the skeleton for the Page model.
+> If you want to migrate up to version one,
+> > create the skeleton for the Page model,
+> > which should be able to store,
+> > > "title" which is a string,
+> > > "content" which is a larger text,
+> > > "created_at" which is the time it was created,
+> > > "updated_at" which is the previous time it was updated.
+> > 
+> If you want to migrate down from version one,
+> > remove the skeleton for the Page model.
 
 This is called a *migration*. Whenever you want to change or add new models you simply add a new migration below, where you increase the version number. All of these migrations builds upon each other like LEGO blocks.
 
@@ -235,14 +237,14 @@ end
 
 When The Camping Server boots up, it will automatically call `Nuts.create`. You can put all kind of startup-code here, but right now we only want to create our skeleton (or upgrade if needed). Start [[The Camping Server | Camping Server]] again and observe:
 
-  $ camping nuts.rb
-  ** Starting Mongrel on 0.0.0.0:3301
-  -- create_table("nuts_schema_infos")
-     -> 0.1035s
-  ==  Nuts::Models::BasicFields: migrating ===================================
-  -- create_table(:nuts_pages)
-     -> 0.0033s
-  ==  Nuts::Models::BasicFields: migrated (0.0038s) ==========================
+    $ camping nuts.rb
+    ** Starting Mongrel on 0.0.0.0:3301
+    -- create_table("nuts_schema_infos")
+       -> 0.1035s
+    ==  Nuts::Models::BasicFields: migrating ===================================
+    -- create_table(:nuts_pages)
+       -> 0.0033s
+    ==  Nuts::Models::BasicFields: migrated (0.0038s) ==========================
 
 Restart it, and enjoy the silence. There’s no point of re-creating the skeleton this time.
 
@@ -254,9 +256,9 @@ Using our model
 
 Let’s explore how our model works by going into the *console*
 
-  $ camping -C nuts.rb
-  ** Starting console
-  >>
+    $ camping -C nuts.rb
+    ** Starting console
+    >>
 
 Now it’s waiting for your input, and will give you the answer when you press Enter. Here’s what I did, leaving out the boring answers. You should add your own pages.
 
