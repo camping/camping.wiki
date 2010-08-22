@@ -9,37 +9,45 @@ Generally, the idea is keep your app small and store in a single file. Your app 
 
 1. Camping setup
 
-<pre><code>require 'rubygems'
-require 'camping'
-
-Camping.goes :Blog</code></pre>
+ruby do
+  require 'rubygems'
+  require 'camping'
+  
+  Camping.goes :Blog
+end
 
 2. Models
 
-<pre><code>module Blog::Models
-  class User < Base; end
-  class Post < Base; belongs_to :user end
-end</code></pre>
+ruby do
+  module Blog::Models
+    class User < Base; end
+    class Post < Base; belongs_to :user end
+  end
+end
 
 3. Controllers
 
-<pre><code>module Blog::Controllers
-  class Index < R '/'
-    def get; render :index end
+ruby do
+  module Blog::Controllers
+    class Index < R '/'
+      def get; render :index end
+    end
   end
-end</code></pre>
+end
 
 4. Views
 
-<pre><code>module Blog::Views
-  def layout
-    html { body { self << yield } }
+ruby do
+  module Blog::Views
+    def layout
+      html { body { self << yield } }
+    end
+    
+    def index
+      div.page "Welcome!"
+    end
   end
-
-  def index
-    div.page "Welcome!"
-  end
-end</code></pre>
+end
 
 (Optional) You may choose to "Give Us a `create' Method":#create-method.
 
@@ -57,15 +65,17 @@ blog/
 
 Your blog.rb would still contain the setup (No. 1):
 
-<pre><code>require 'rubygems'
-require 'camping'
-
-Camping.goes :Blog
-
-require 'blog/helpers'  # if needed
-require 'blog/models'
-require 'blog/views'
-require 'blog/controllers'</code></pre>
+ruby do
+  require 'rubygems'
+  require 'camping'
+  
+  Camping.goes :Blog
+  
+  require 'blog/helpers'  # if needed
+  require 'blog/models'
+  require 'blog/views'
+  require 'blog/controllers'
+end
 
 h2(#small-apps). Small Apps, Many Mounts
 
@@ -85,7 +95,12 @@ For example, if R(View, 1) is used in the blogging app mounted at /blog, the lin
 
 h2(#create-method). Give Us a `create' Method
 
-Yeah. 
+ruby do
+  def Blog.create
+    # Code in here will run when the app starts, or reloads, but not when requests happen.
+    # You can use it to create database bits and pieces, files, folders, and so on.
+  end
+end
 
 h2(#server). The Camping Server
 
