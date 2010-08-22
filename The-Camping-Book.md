@@ -14,7 +14,7 @@ Enough talk. Ready? Let’s "get started".
     * [[Using our model | Book: Getting Started#Using our model]]
     * [[Wrapping it up | Book: Getting Started#Wrapping it up]]
     * [[The last touch | Book: Getting Started#The last touch]]
-    * [[Phew | Book: Getting Started#Phew]]
+    * [[Phew | Book: Getting Started#Phew-]]
 2.  [[Appendix I: Upgrade Notes | Book: Appendix I]]
     * [[From 2.0 to 2.1 | Book: Appendix I#From 2.0 to 2.1]]
     * [[From 1.5 to 2.0 | Book: Appendix I#From 1.5 to 2.0]]
