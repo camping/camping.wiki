@@ -104,7 +104,7 @@ end
 
 h2(#server). The Camping Server
 
-!http://redhanded.hobix.com/images/campingserverlayout.png!
+!campingserverlayout.png!
 
 The Camping Server is basically a set of rules. At the very least, The Camping Server must:
 
