@@ -1,4 +1,4 @@
-Camping is mainly active on the [[Mailing List]], but we're also hanging around on IRC too! Huddled around the warm flickering glow of red pixels on some freshly cut logs, we exchange ghost stories of bugs passed, ideas for the future, and most importantly, just sit in awe at the stars, the universe, and everything.
+Camping is mainly active on the [[Mailing List]], but we're also hanging around on IRC too! Huddled around the warm flickering glow of red pixels on some recently rotated logs, we exchange ghost stories of bugs passed, ideas for the future, and most importantly, just sit in awe at the stars, the universe, and everything.
 
 It's a common mistake at first to think this awe to be idling, but I can assure you fully that it is much more of a meditative state than any lack of interest. If you know what IRC is, head on over to freenode, in the #camping channel, otherwise:
 
