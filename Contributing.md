@@ -1,9 +1,11 @@
 You can contribute to Camping in several ways. For starters:
 
-* check through the issues and see what you can do
-* join the mailing list and help out answering questions
+* check through [the issues](http://github.com/camping/camping/issues) and see what you can do
+* join the [mailing list](http://rubyforge.org/mailman/listinfo/camping-list) and help out answering questions
+* be available on IRC [(#camping @ irc.freenode.net)](http://java.freenode.net/?channel=camping) when you can
 * write something useful on deployment for your setup
 * try something new and let the community know how it went
 * send you Camping site to the mailing list so it can be included
+* help us finish [the website](http://camping.rubyforge.org/index.html)
 
 You don't have to be a Ruby expert, but that helps too...
