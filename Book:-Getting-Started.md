@@ -214,16 +214,15 @@ end
 
 Now we have our first version of our model. It says:
 
-> If you want to migrate up to version one,
-> > create the skeleton for the Page model,
-> > which should be able to store,
-> > > "title" which is a string,
-> > > "content" which is a larger text,
-> > > "created_at" which is the time it was created,
-> > > "updated_at" which is the previous time it was updated.
-> > 
-> If you want to migrate down from version one,
-> > remove the skeleton for the Page model.
+* If you want to migrate up to version one,
+  * create the skeleton for the Page model,
+    * which should be able to store,
+      * "title" which is a string,
+      * "content" which is a larger text,
+      * "created_at" which is the time it was created,
+      * "updated_at" which is the previous time it was updated. 
+* If you want to migrate down from version one,
+  * remove the skeleton for the Page model.
 
 This is called a *migration*. Whenever you want to change or add new models you simply add a new migration below, where you increase the version number. All of these migrations builds upon each other like LEGO blocks.
 
