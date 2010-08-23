@@ -43,7 +43,7 @@ Alright! There are as many as a dozen people idling on [[IRC]] right now! We als
 
 **[[Installation]]**: If you have [RubyGems](http://rubygems.org/), **`gem install camping`**. This guide will help if you'd like to use even newer versions, or have any trouble installing.
 
-**[The Camping Book](http://camping.rubyforge.org/book.html)**: A nifty little pocket full of tricks.
+**[[The Camping Book]]**: A nifty little pocket full of tricks.
 
 **[[Rules of Thumb]]**: All about thumbs.
 
