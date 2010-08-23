@@ -13,7 +13,9 @@ h2. Camping 'plug-ins' and 'add-ons'
 
 From "Philippe Monnet":http://blog.monnet-usa.com/ :
 
-* "Google sitemap generator":http://gist.github.com/330973 (Paste the code in your app controllers module, then customize two things: 1. your site's base url: <code>SITE_BASE_URL = "http://www.myapp.com"</code>; 2. a list of the controllers you want to expose on the sitemap, since you may not want to expose all controllers)
+* "Google sitemap generator":http://gist.github.com/330973 (Paste the code in your app controllers module, then customize two things:
+ # your site's base url: <code>SITE_BASE_URL = "http://www.myapp.com"</code>;
+ # a list of the controllers you want to expose on the sitemap, since you may not want to expose all controllers)
 * "NewRelic Support for Camping":http://blog.monnet-usa.com/?p=223
 
 From "@Bluebie":http://twitter.com/Bluebie:
