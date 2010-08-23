@@ -43,7 +43,7 @@ Install any other gems you might need for your app, then use your SFTP or FTP so
 
 ruby do
   require 'rubygems'
-  ENV['GEM_PATH'] = File.join(File.dirname(__FILE__), '../.gems') if File.exist?('/dh')
+  ENV['GEM_PATH'] = File.join(File.dirname(__FILE__), '..', '.gems') if File.exist?('/dh')
   Gem.clear_paths
   require 'rack'
   require 'blog.rb'
