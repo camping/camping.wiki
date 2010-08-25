@@ -96,11 +96,12 @@ Using a Rack-compatible Webhost
 
 Follow your Webhost's instructions, and in the config.ru file, add a little something like this:
 
-ruby do
+```ruby
   ... 
   require 'blog' 
   run Blog 
 end
+```
 
 You can also use [Rack::URLMap](http://rack.rubyforge.org/doc/Rack/URLMap.html) to plug a whole bunch of different apps in to one folder. A camping app here, a rails project there, a sinatra doodad over there in the corner messing up the whole global namespace. The possibilities are severely limited!
 
