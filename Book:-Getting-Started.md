@@ -425,4 +425,4 @@ You’ve taken quite a few steps in the last minutes. You deserve a break. But l
 * Place your models before your migrations.
 * Helpers are helpful.
 
-Unfortunately, the book stops here for now. Come back in a few months, or join the mailing list to stay updated, and hopefully there’s another chapter waiting for you.
+This book is a work in progress, and new chapters will likely be inserted after this one later, but for now the next chapter is [Publishing an App | Book: Publishing an App], which will guide you through a few ways you can put the app you just made online somewhere.
