@@ -27,3 +27,4 @@ gem install --local camping-VERSION.gem</code></pre>
 h2. Other guides
 
 * [[Preparing Mac OS X Leopard for Camping]]
+* [[Camping in jRuby]]
