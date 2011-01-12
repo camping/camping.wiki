@@ -1,0 +1,19 @@
+Sometimes, you want to camp on the summit of [[jRuby|http://jruby.org/]]. It has a great view.
+
+*The base gem*
+<pre><code>jgem install camping</code></pre>
+
+*For using views*
+<pre><code>jgem install markaby</code></pre>
+
+*For working with an Sqlite database*
+<pre><code>jgem install activerecord
+jgem install activerecord-jdbcsqlite3-adapter</code></pre>
+
+Using a database like that needs a little extra work. To avoid getting scary errors that say things like 
+
+LoadError at / <br>
+no such file to load -- sqlite3
+
+You'll need to have the following line in your code:
+<pre><code>ActiveRecord::Base.establish_connection(:adapter => 'jdbcsqlite3', :database => "foo.sqlite3")</pre></code>
