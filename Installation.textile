@@ -28,3 +28,4 @@ h2. Other guides
 
 * [[Preparing Mac OS X Leopard for Camping]]
 * [[Camping in jRuby]]
+* "Deploying Camping to Heroku":http://radiant-sunset-95.heroku.com/how-to-run-camping-2-apps-on-heroku
