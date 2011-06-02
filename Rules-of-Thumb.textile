@@ -9,16 +9,15 @@ Generally, the idea is keep your app small and store in a single file. Your app 
 
 1. Camping setup
 
-ruby do
+bc. ruby do
   require 'rubygems'
   require 'camping'
-  
   Camping.goes :Blog
 end
 
 2. Models
 
-ruby do
+bc. ruby do
   module Blog::Models
     class User < Base; end
     class Post < Base; belongs_to :user end
@@ -27,7 +26,7 @@ end
 
 3. Controllers
 
-ruby do
+bc. ruby do
   module Blog::Controllers
     class Index < R '/'
       def get; render :index end
@@ -37,12 +36,11 @@ end
 
 4. Views
 
-ruby do
+bc. ruby do
   module Blog::Views
     def layout
       html { body { self << yield } }
     end
-    
     def index
       div.page "Welcome!"
     end
@@ -55,22 +53,20 @@ h3. What if Things Get Out of Hand?
 
 If you're piling up models and controllers, your file may begin to exceed 200 lines, which means lots of paging up and down. Go ahead and store your models, controllers and views in three separate files. Your directory structure should end up like this:
 
-<pre><code>blog.rb
+bc. blog.rb
 blog/
   models.rb
   controllers.rb
-  views.rb</code></pre>
+  views.rb
 
 (Note, for the development reloading to work, your required files (models.rb etc.) must be in a subdirectory named after your app.)
 
 Your blog.rb would still contain the setup (No. 1):
 
-ruby do
+bc. ruby do
   require 'rubygems'
   require 'camping'
-  
   Camping.goes :Blog
-  
   require 'blog/helpers'  # if needed
   require 'blog/models'
   require 'blog/views'
@@ -81,7 +77,7 @@ h2(#small-apps). Small Apps, Many Mounts
 
 Rather than building huge Camping apps, the idea here is to write small apps which can each be mounted at directories on your web server. One restriction: these apps will share a database. However, this allows applications to access each other's tables and simplifies setup and configuration.
 
-The camping tool starts a web server which mounts apps in this fashion. If you want to mount all your apps, run <code>camping apps/**/*.rb</code>.
+The camping tool starts a web server which mounts apps in this fashion. If you want to mount all your apps, run @camping apps/**/*.rb@.
 
 You'll end up with:
 
@@ -95,7 +91,7 @@ For example, if R(View, 1) is used in the blogging app mounted at /blog, the lin
 
 h2(#create-method). Give Us a `create' Method
 
-ruby do
+bc. ruby do
   def Blog.create
     # Code in here will run when the app starts, or reloads, but not when requests happen.
     # You can use it to create database bits and pieces, files, folders, and so on.
@@ -120,4 +116,4 @@ h3. bin/camping
 
 Camping comes with a very simple version of The Camping Server. bin/camping uses either WEBrick or Mongrel (if you have it installed.)
 
-Run it like this: <code>camping /var/www/camping/*</code>. It will follow all of the rules above.
+Run it like this: @camping /var/www/camping/*@. It will follow all of the rules above.
