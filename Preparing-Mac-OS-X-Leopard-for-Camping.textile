@@ -4,7 +4,7 @@ If you don't have it already, install the latest Developer Tools that will run o
 
 h2. Gem locations in Leopard
 
-Camping and the gems it uses can easily be installed with the default Leopard system. There are various sources of information (and warnings) about this but (if you aren't using "Macports":http://www.macports.org/ or installing to "usr/local":http://hivelogic.com/articles/using_usr_local) never fear, here's what you need to know.
+Camping and the gems it uses can easily be installed with the default Leopard system. There are various sources of information (and warnings) about this but (if you aren't using "Macports":http://www.macports.org/, "Homebrew":http://mxcl.github.com/homebrew/ or installing to "usr/local":http://hivelogic.com/articles/using_usr_local) never fear, here's what you need to know.
 
 The default gems that come with Leopard are at:
 @/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/gems/1.8@
