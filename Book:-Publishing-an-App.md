@@ -38,7 +38,7 @@ Enable the "Passenger (Ruby/Python apps only):" option in a domain's settings, f
 
 Install any other gems you might need for your app, then use your SFTP or FTP software to upload the file to the folder labeled with your domain's name. Lastly, you'll need to add a few things:
 
-* A folder called 'tmp', containing a file called 'restart.txt', which you'll need to change whenever you need to make Dreamhost reload your app's source code.
+* A folder called 'tmp', containing a file called 'restart.txt', which you'll need to change whenever you need to make Dreamhost reload your app's source code (while you're trying things out, you can change this filename to 'always_restart.txt' to reload the app with each request).
 * A file called config.ru, containing something like:
 
 ```ruby
