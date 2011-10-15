@@ -41,18 +41,18 @@ Install any other gems you might need for your app, then use your SFTP or FTP so
 * A folder called 'tmp', containing a file called 'restart.txt', which you'll need to change whenever you need to make Dreamhost reload your app's source code.
 * A file called config.ru, containing something like:
 
-ruby do
-  require 'rubygems'
-  ENV['GEM_PATH'] = File.join(File.dirname(__FILE__), '..', '.gems') if File.exist?('/dh')
-  Gem.clear_paths
-  require 'rack'
-  require 'blog.rb'
-  
-  use Rack::ShowExceptions # optional, but helpful if there's any errors
-  
-  Blog.create if Blog.respond_to? :create
-  run Blog
-end
+    ruby do
+      require 'rubygems'
+      ENV['GEM_PATH'] = File.join(File.dirname(__FILE__), '..', '.gems') if File.exist?('/dh')
+      Gem.clear_paths
+      require 'rack'
+      require 'blog.rb'
+      
+      use Rack::ShowExceptions # optional, but helpful if there's any errors
+      
+      Blog.create if Blog.respond_to? :create
+      run Blog
+    end
 
 Make sure it's all uploaded, and your app should be online! Yay!
 
@@ -61,7 +61,7 @@ Using Heroku
 
 **Cost**: None for small apps; **Limitations**: Cannot change files in the filesystem, must use database; **Extra Requirements**: Need to install and use git to upload your app to the Heroku servers.
 
-Someone should really add stuff to this section.
+Someone should really add stuff to this section. For now, see [How to run Camping 2.0 apps on Heroku](http://radiant-sunset-95.heroku.com/how-to-run-camping-2-apps-on-heroku) or [Heroku's own guide for Rack-based apps](http://devcenter.heroku.com/articles/rack#frameworks) (scroll down for Camping).
 
 
 Using Google App Engine
@@ -77,16 +77,16 @@ Using a CGI Webhost
 
 Firstly, make sure your webhost can run ruby apps. Most can, thankfully. If you have shell access, you can check by entering 'which ruby' and seeing if it finds anything. Unfortunately, different webhosts work differently, so we can't provide specific instructions for installing rubygems on your webhost. If all else fails, you can extract the files from the `lib` folder within each gem, put the files in a folder, and add the big folder to your load path. Once you've done this, you'll just need to make sure your camping app file starts with:
 
-ruby do
-  #!/usr/bin/ruby
-end
+    ruby do
+      #!/usr/bin/ruby
+    end
 
 And then either the simple postamble, or the complex postamble:
 
-ruby do
-  # Plug it in to CGI
-  Rack::Handler::CGI.run(Blog)) if __FILE__ == $0
-end
+    ruby do
+      # Plug it in to CGI
+      Rack::Handler::CGI.run(Blog)) if __FILE__ == $0
+    end
 
 Then upload it to your server, and change the file's permissions to have all the executable bits set. You should now be able to visit the file using your web browser (for example, http://example.com/blog.rb). In fact, you don't even need the .rb. the `#!/usr/bin/ruby` line lets your server know what kind of file it is. :)
 
