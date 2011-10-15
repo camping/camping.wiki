@@ -92,6 +92,7 @@ ruby do
   # Plug it in to CGI
   Rack::Handler::CGI.run(Blog)) if __FILE__ == $0
 end
+```
 
 Then upload it to your server, and change the file's permissions to have all the executable bits set. You should now be able to visit the file using your web browser (for example, http://example.com/blog.rb). In fact, you don't even need the .rb. the `#!/usr/bin/ruby` line lets your server know what kind of file it is. :)
 
@@ -107,6 +108,8 @@ Follow your Webhost's instructions, and in the config.ru file, add a little some
   run Blog 
 end
 ```
+
+To set up Passenger and Rack for really easy deployment under Apache or Nginx see [the screencasts on the Passenger site](http://www.modrails.com/). If you have (e.g.) Apache on your computer, this is also good for local testing too.
 
 You can also use [Rack::URLMap](http://rack.rubyforge.org/doc/Rack/URLMap.html) to plug a whole bunch of different apps in to one folder. A camping app here, a rails project there, a sinatra doodad over there in the corner messing up the whole global namespace. The possibilities are severely limited!
 
