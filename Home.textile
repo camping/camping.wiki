@@ -18,6 +18,10 @@ h2. The World of Camping
 * "The Camping Reference":http://camping.rubyforge.org/api.html: Complete documentation for Camping
 * "Bugs/issues":http://github.com/camping/camping/issues: See if others have the same issues, or report it yourself
 
+h2. Neat Guides and Tutorials
+
+* Coming soon, why don't you add something?
+
 h2. Other Useful Pages
 
 * "Camping 2.0 announcement":http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/360767 on RubyTalk
