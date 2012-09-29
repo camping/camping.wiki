@@ -1,0 +1,10 @@
+
+
+To create source blocks (long blocks of code), follow the same syntax as above but with an extra line denoting the inline source and lines of four dashes (----) delimiting the source block.. An example of Python source is below:
+
+.python.py
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+----
