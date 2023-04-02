@@ -2,39 +2,39 @@
 
 Camping is a small web framework, less than 4k, a little white blood cell in the vein of Rails. [See it for yourself](http://github.com/camping/camping/blob/master/lib/camping.rb). Most camping apps are just one single file, packed full of Vitamins [MVC](http://en.wikipedia.org/wiki/Model–View–Controller#Overview) and [b12](http://en.wikipedia.org/wiki/Vitamin_B12). A pocket full of tricks to free you of the globally namespaced doom of [Sinatra](http://www.sinatrarb.com/), and the complexity of [Rails](http://rubyonrails.org/). Camping and Rails are good friends though, so you can be sure if you ever outgrow your tent, Rails will help make your app the Next Big Thing™.
 
-<img src="/camping-little-wheels.png" width="120" style="float: right; margin-left: 1ex;">
+<img src="https://github.com/camping/camping/blob/master/extras/images/little-wheels.png?raw=true" width="320" style="float: right; margin-left: 1ex;">
 
 Camping is the little wheels. Camping isn't serious business, but it's powerful and faster than most of the competition. Camping is for hackers and tricksters parasailing off the edge of the earth. Camping is because programming isn't for commerce. Camping is for creation and mischief. Camping is a toy. Camping isn't a best practice. Here's a blog:
 
 Little Blog
 --------------
 
-ruby do
-  Camping.goes :Blog
+```ruby
+Camping.goes :Blog
 
-  module Blog::Models
-    class Post < Base; end
-  end
+module Blog::Models
+  class Post < Base; end
+end
 
-  module Blog::Controllers
-    class Index
-      def get
-        @posts = Post.all
-        render :index
-      end
-    end
-  end
-
-  module Blog::Views
-    def index
-      @posts.each do |post|
-        h1 post.title
-        div.content! { post.body }
-      end
+module Blog::Controllers
+  class Index
+    def get
+      @posts = Post.all
+      render :index
     end
   end
 end
 
+module Blog::Views
+  def index
+    @posts.each do |post|
+      h1 post.title
+      div.content! { post.body }
+    end
+  end
+end
+
+```
 
 Okay, but help me!
 ----------------------------
