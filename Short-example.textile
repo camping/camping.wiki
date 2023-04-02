@@ -2,7 +2,8 @@ Camping encourages short, elegant applications. In this example, we're going to 
 
 The site can be stored in a single file called homepage.rb. Run it like: <code>camping homepage.rb</code>
 
-<pre><code>require 'camping'
+```ruby
+require 'camping'
 Camping.goes :HomePage
 
 module HomePage::Controllers
@@ -54,7 +55,8 @@ module HomePage::Views
   def sample
     p 'A sample page'
   end
-end</code></pre>
+end
+```
 
 h2. Further examples
 
